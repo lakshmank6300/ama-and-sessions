@@ -1,0 +1,41 @@
+**What is the purpose of JavaScript? (Adhikya Edammala)**
+JavaScript is used to make web pages interactive and dynamic.
+
+**What is JavaScript? (Allanki VV Manikanta Sai)**
+JavaScript is a programming language used to create interactive web applications.
+
+**What is ECMAScript? (Arpit Yadav)**
+ECMAScript is the standard specification that defines how JavaScript should work.
+
+**What is a template string in JavaScript? (Boorle Sowmya Sri Lakshmi)**
+A template string uses backticks (`` ` ``) and allows embedding variables using `${}`. we can also use single and double quotes in that.
+
+**Difference between `let` and `const`? (M Harivardhan Reddy)**
+`let` allows reassignment, while `const` does not allow reassignment after declaration.
+
+**Difference between `let` and `var`? (Md Musharaf)**
+`let` is block-scoped, while `var` is function-scoped and can be redeclared.
+
+**Difference between Java and JavaScript? (Naman Sharma)**
+Java is a compiled, strongly typed language, while JavaScript is interpreted and dynamically typed.
+
+**What is DOM? (Nayunipatruni Harsha Vardhan)**
+DOM (Document Object Model) represents an HTML document as objects that JavaScript can access and modify.
+
+**What is the data type of `null`? (Parlapalli Sulochana)**
+`typeof null` returns `"object"` due to a historical bug in JavaScript.
+
+**JavaScript is client-side or server-side? (Rongala Vasu)**
+JavaScript is both client-side (browser) and server-side (Node.js).
+
+**Difference between `==` and `===`? (Rovinpal Udupi)**
+`==` compares values after type conversion, while `===` compares both value and data type.
+
+**How do we include a JavaScript file in HTML? (Tumma Haritha)**
+Using the `<script src="file.js"></script>` tag.
+
+**What is string interpolation? (Vikas Mehta)**
+String interpolation inserts variables or expressions into strings using `${}` inside template literals.
+
+**Does JavaScript fully follow Object-Oriented Programming? (Yash Nitin Raut)**
+No, JavaScript is a multi-paradigm language that supports OOP, functional, and procedural programming.
